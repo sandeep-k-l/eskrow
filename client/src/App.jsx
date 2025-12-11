@@ -5,7 +5,7 @@ import StockChart from "./components/StockChart";
 import StockModal from "./components/StockModal";
 
 // Connect to backend
-const socket = io.connect("http://localhost:3001");
+const socket = io.connect("https://eskrow.onrender.com");
 
 const DEFAULT_STOCKS = [
   'GOOG', 'TSLA', 'AMZN', 'META', 'NVDA',
